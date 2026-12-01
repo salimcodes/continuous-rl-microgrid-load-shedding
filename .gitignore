@@ -3,7 +3,7 @@
 # and the audit JSON as evidence backing the paper's numbers.
 experiment/models*/
 experiment/logs*/
-experiment/final.csv
+# experiment/final.csv is the dataset and is tracked
 experiment/*.log
 experiment/results*/raw_episode_results.json
 __pycache__/

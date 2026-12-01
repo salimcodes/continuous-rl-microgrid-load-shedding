@@ -17,7 +17,7 @@ supplementary material is ever wanted, but are not referenced by
 `main.tex`.
 
 Reviews: 2x strong accept, 1x weak accept with methodological concerns
-(reviewer 3). This document tracks how each point in `feedback.md` was
+(reviewer 3). This document tracks how each point raised in review was
 addressed for the camera-ready.
 
 ## 1. Random-beats-Greedy anomaly (reviewer 3, priority fix)
